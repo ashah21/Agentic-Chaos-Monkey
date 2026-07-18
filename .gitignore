@@ -1,0 +1,11 @@
+# JavaScript dependencies and generated bundles
+node_modules/
+dist/
+
+# Python environments and generated files
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local editor and operating-system metadata
+.DS_Store
